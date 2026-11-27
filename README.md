@@ -91,19 +91,6 @@ go test ./...
 
 ---
 
-## ✅ Verified Tests
-
-```bash
-# Mask crack — cracked jokerlives001 in ~35ms
-./bolt crack \
-  -hash '$y$j9T$7pQfqSZqBOyVfnfKi6kND0$4SG79SV0zpLyLzzWLxyuvlR/NJ9RJ/RmximP7YaaqF4' \
-  -mask 'jokerlives?d?d?d'
-
-# Unit tests
-go test ./internal/engine/   # PASS 0.007s
-```
-
----
 
 ## ⚠️ Legal Notice
 
