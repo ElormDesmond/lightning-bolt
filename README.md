@@ -17,7 +17,7 @@ Lightning Bolt is a CGO-powered, smart-mask password cracker that runs locally o
 | **Distributed cluster** | Manager streams GOB-encoded batches to N workers over TCP |
 | **TLS / mTLS / token auth** | Cluster transport hardening (Phase 2) |
 
----
+
 
 ## 🗂️ Project Structure
 
