@@ -1,0 +1,14 @@
+# --- Compiled binaries ---
+bolt
+lbolt
+gen_target_digits
+
+# --- Go build cache ---
+*.test
+*.out
+
+# --- OS / editor ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
